@@ -274,11 +274,11 @@
   },
   {
     "away": "FC Barcelona",
-    "away_score": null,
+    "away_score": 5,
     "competition_key": "laliga",
     "competition_name": "LaLiga",
     "home": "Real Club Deportivo de A Coruña SAD",
-    "home_score": null,
+    "home_score": 1,
     "leg": null,
     "phase": "Lliga",
     "round_name": null,
@@ -289,7 +289,7 @@
     "standings_eligible": true,
     "start_date": "2026-11-29",
     "start_datetime": "2026-11-29T16:15:00+01:00",
-    "status": "scheduled",
+    "status": "completed",
     "time_confirmed": true,
     "venue": "Estadio ABANCA-RIAZOR"
   },
@@ -350,10 +350,10 @@
     "source_game_id": "g2650926",
     "source_url": "https://www.laliga.com/laliga-easports/calendario",
     "standings_eligible": true,
-    "start_date": "2026-12-20",
-    "start_datetime": null,
+    "start_date": "2026-12-19",
+    "start_datetime": "2026-12-19T21:00:00+01:00",
     "status": "scheduled",
-    "time_confirmed": false,
+    "time_confirmed": true,
     "venue": "Spotify Camp Nou"
   },
   {
