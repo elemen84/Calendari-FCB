@@ -463,11 +463,11 @@
   },
   {
     "away": "Club Atlético de Madrid SAD",
-    "away_score": null,
+    "away_score": 1,
     "competition_key": "laliga",
     "competition_name": "LaLiga",
     "home": "FC Barcelona",
-    "home_score": null,
+    "home_score": 2,
     "leg": null,
     "phase": "Lliga",
     "round_name": null,
@@ -478,7 +478,7 @@
     "standings_eligible": true,
     "start_date": "2026-12-02",
     "start_datetime": "2026-12-02T21:30:00+01:00",
-    "status": "scheduled",
+    "status": "completed",
     "time_confirmed": true,
     "venue": "Spotify Camp Nou"
   },
