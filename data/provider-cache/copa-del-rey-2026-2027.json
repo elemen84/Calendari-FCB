@@ -1,0 +1,23 @@
+[
+  {
+    "away": "FC Barcelona",
+    "away_score": null,
+    "competition_key": "copa-del-rey",
+    "competition_name": "Copa del Rei",
+    "home": "Real Zaragoza SAD",
+    "home_score": null,
+    "leg": null,
+    "phase": null,
+    "round_name": "Dieciseisavos",
+    "round_number": 5,
+    "season": "2026/2027",
+    "source_game_id": "g2702181",
+    "source_url": "https://rfef.es/es/competiciones/copa-del-rey",
+    "standings_eligible": false,
+    "start_date": "2026-12-16",
+    "start_datetime": null,
+    "status": "scheduled",
+    "time_confirmed": false,
+    "venue": "Ibercaja Estadio"
+  }
+]
