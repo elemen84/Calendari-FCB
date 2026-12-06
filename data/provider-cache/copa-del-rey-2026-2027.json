@@ -14,10 +14,10 @@
     "source_game_id": "g2702181",
     "source_url": "https://rfef.es/es/competiciones/copa-del-rey",
     "standings_eligible": false,
-    "start_date": "2026-12-16",
-    "start_datetime": null,
+    "start_date": "2026-12-15",
+    "start_datetime": "2026-12-15T21:00:00+01:00",
     "status": "scheduled",
-    "time_confirmed": false,
+    "time_confirmed": true,
     "venue": "Ibercaja Estadio"
   }
 ]

@@ -295,11 +295,11 @@
   },
   {
     "away": "Real Club Celta de Vigo SAD",
-    "away_score": null,
+    "away_score": 1,
     "competition_key": "laliga",
     "competition_name": "LaLiga",
     "home": "FC Barcelona",
-    "home_score": null,
+    "home_score": 4,
     "leg": null,
     "phase": "Lliga",
     "round_name": null,
@@ -310,7 +310,7 @@
     "standings_eligible": true,
     "start_date": "2026-12-05",
     "start_datetime": "2026-12-05T21:00:00+01:00",
-    "status": "scheduled",
+    "status": "completed",
     "time_confirmed": true,
     "venue": "Spotify Camp Nou"
   },
@@ -371,10 +371,10 @@
     "source_game_id": "g2650934",
     "source_url": "https://www.laliga.com/laliga-easports/calendario",
     "standings_eligible": true,
-    "start_date": "2027-01-03",
-    "start_datetime": null,
+    "start_date": "2027-01-02",
+    "start_datetime": "2027-01-02T21:00:00+01:00",
     "status": "scheduled",
-    "time_confirmed": false,
+    "time_confirmed": true,
     "venue": "RCDE Stadium"
   },
   {
