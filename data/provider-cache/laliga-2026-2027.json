@@ -316,11 +316,11 @@
   },
   {
     "away": "FC Barcelona",
-    "away_score": null,
+    "away_score": 6,
     "competition_key": "laliga",
     "competition_name": "LaLiga",
     "home": "Málaga Club de Fútbol SAD",
-    "home_score": null,
+    "home_score": 0,
     "leg": null,
     "phase": "Lliga",
     "round_name": null,
@@ -331,7 +331,7 @@
     "standings_eligible": true,
     "start_date": "2026-12-12",
     "start_datetime": "2026-12-12T18:30:00+01:00",
-    "status": "scheduled",
+    "status": "completed",
     "time_confirmed": true,
     "venue": "La Rosaleda"
   },
