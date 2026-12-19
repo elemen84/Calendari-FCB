@@ -19,5 +19,26 @@
     "status": "completed",
     "time_confirmed": true,
     "venue": "Ibercaja Estadio"
+  },
+  {
+    "away": "FC Barcelona",
+    "away_score": null,
+    "competition_key": "copa-del-rey",
+    "competition_name": "Copa del Rei",
+    "home": "Real Sporting de Gijón SAD",
+    "home_score": null,
+    "leg": null,
+    "phase": null,
+    "round_name": "Octavos",
+    "round_number": 6,
+    "season": "2026/2027",
+    "source_game_id": "g2704726",
+    "source_url": "https://rfef.es/es/competiciones/copa-del-rey",
+    "standings_eligible": false,
+    "start_date": "2027-01-06",
+    "start_datetime": null,
+    "status": "scheduled",
+    "time_confirmed": false,
+    "venue": "El Molinón-Enrique Castro \"Quini\""
   }
 ]
