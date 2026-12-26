@@ -24,7 +24,7 @@ from src.providers.common import (
 )
 
 BASE_URL = "https://apim.laliga.com/public-service"
-PUBLIC_FRONTEND_KEY = "c13c3a8e2f6b46da9c5c425cf61fab3e"
+PUBLIC_FRONTEND_KEY = "a6781bdf919c4264acafff29b78a8c37"
 COMPETITION_KEY = "laliga"
 COMPETITION_NAME = "LaLiga"
 

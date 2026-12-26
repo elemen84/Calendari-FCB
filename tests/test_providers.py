@@ -57,6 +57,19 @@ class UEFAFakeClient:
         raise AssertionError(f"URL inesperada: {url}")
 
 
+def test_public_frontend_key_fallback_is_current_for_laliga_and_copa(
+    monkeypatch: pytest.MonkeyPatch,
+) -> None:
+    monkeypatch.delenv("LALIGA_API_KEY", raising=False)
+    expected = "a6781bdf919c4264acafff29b78a8c37"
+
+    laliga = LaLigaProvider(config(), FakeClient({}))
+    copa = CopaProvider(config(), FakeClient({}))
+
+    assert laliga.headers["Ocp-Apim-Subscription-Key"] == expected
+    assert copa.headers["Ocp-Apim-Subscription-Key"] == expected
+
+
 def laliga_match() -> dict[str, Any]:
     return {
         "id": 10,
